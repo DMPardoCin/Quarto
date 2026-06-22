@@ -10,5 +10,5 @@ public class PieceEntity extends BaseEntity {
     private Color color;
     private Size size;
     private Shape shape;
-    private boolean hole;
+    private Boolean hole;
 }
